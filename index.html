@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>DYDA GPS PRO</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css"/>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="dato.json">
+<link rel="manifest" href="sw.js">
+
+</head>
+<body>
+
+<div id="map"></div>
+
+<div class="panel">
+  <h2>🚗 DYDA GPS</h2>
+
+  <input type="text" id="destino" placeholder="¿A dónde vas? (Ej: Bogotá)">
+
+  <div class="botones">
+    <button onclick="usarUbicacion()">📍 Mi ubicación</button>
+    <button onclick="buscarDireccion()">🔍 Buscar</button>
+  </div>
+
+  <div class="info">
+    <p>📏 <span id="distancia">0</span> km</p>
+    <p>⏱️ <span id="tiempo">0</span> min</p>
+    <p>⚡ <span id="velocidad">0</span> km/h</p>
+  </div>
+
+  <div id="instrucciones" class="instrucciones"></div>
+</div>
+
+<!-- LIBRERÍAS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+
+<!-- TU JS -->
+<script src="app.js"></script>
+
+<!-- 👇 AQUÍ VA EXACTAMENTE -->
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+
+</body>
+</html>

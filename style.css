@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+#map {
+  height: 60vh; /* tamaño del mapa */
+  width: 100%;
+}
+
+/* PANEL */
+.panel {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #111;
+  color: white;
+  padding: 15px;
+  border-radius: 20px 20px 0 0;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+/* BOTONES */
+.botones {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #555;
+}
+
+/* INFO */
+.info {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+/* INSTRUCCIONES */
+.instrucciones {
+  margin-top: 10px;
+  max-height: 120px;
+  overflow-y: auto;
+  font-size: 13px;
+  background: #222;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.instrucciones p {
+  margin: 5px 0;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+}
